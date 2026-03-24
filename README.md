@@ -109,6 +109,11 @@ tmp-index     900mb       450mb           450mb         1250
 python3 -m unittest discover -s tests -v
 ```
 
+## Changelog And Releases
+
+- Project history is tracked in `CHANGELOG.md`
+- The first release is `v1.0.0`
+
 ## Error Handling
 
 The utility returns clear error messages for:
