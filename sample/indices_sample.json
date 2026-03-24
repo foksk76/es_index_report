@@ -1,0 +1,65 @@
+[
+  {
+    "health": "green",
+    "status": "open",
+    "index": "metrics-prod-000001",
+    "docs.count": "1500000",
+    "store.size": "120.5gb",
+    "pri.store.size": "60.2gb",
+    "dataset.size": "60.2gb"
+  },
+  {
+    "health": "green",
+    "status": "open",
+    "index": "metrics-prod-000002",
+    "docs.count": "1050000",
+    "store.size": "99.1gb",
+    "pri.store.size": "49.6gb",
+    "dataset.size": "49.6gb"
+  },
+  {
+    "health": "green",
+    "status": "open",
+    "index": "app-logs-000001",
+    "docs.count": "210000",
+    "store.size": "18.5gb",
+    "pri.store.size": "9.2gb",
+    "dataset.size": "9.2gb"
+  },
+  {
+    "health": "green",
+    "status": "open",
+    "index": "app-logs-000002",
+    "docs.count": "135500",
+    "store.size": "12.3gb",
+    "pri.store.size": "6.2gb",
+    "dataset.size": "6.2gb"
+  },
+  {
+    "health": "yellow",
+    "status": "open",
+    "index": "audit",
+    "docs.count": "11000",
+    "store.size": "4.2gb",
+    "pri.store.size": "2.1gb",
+    "dataset.size": "2.1gb"
+  },
+  {
+    "health": "yellow",
+    "status": "open",
+    "index": "tmp-index",
+    "docs.count": "1250",
+    "store.size": "900mb",
+    "pri.store.size": "450mb",
+    "dataset.size": "450mb"
+  },
+  {
+    "health": "green",
+    "status": "open",
+    "index": "broken-size-000001",
+    "docs.count": "77",
+    "store.size": "invalid",
+    "pri.store.size": "",
+    "dataset.size": "-"
+  }
+]
