@@ -10,7 +10,10 @@ htmlcov/
 venv/
 env/
 .idea/
-.vscode/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
 dist/
 build/
 *.egg-info/
